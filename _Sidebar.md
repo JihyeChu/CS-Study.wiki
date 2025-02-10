@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/JihyeChu/CS-Study/wiki"> 팀 건밴션 </a></h1>
+<h1><a href="https://github.com/JihyeChu/CS-Study/wiki"> 팀 컨밴션 </a></h1>
 
 <h1> 팀 컨벤션 </h1>
 <ul>
